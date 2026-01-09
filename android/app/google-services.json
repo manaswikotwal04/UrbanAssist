@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "368742977890",
+    "project_id": "urbanassist-42681",
+    "storage_bucket": "urbanassist-42681.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368742977890:android:0cf636756ec8d0b6e3dc3b",
+        "android_client_info": {
+          "package_name": "com.example.urban_assist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyUybfo3MS8xb-lRuH276jDnVNuEKsP3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
